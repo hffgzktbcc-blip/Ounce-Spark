@@ -1,3 +1,5 @@
+> **Paused** — active ARM64 execution and differential verification work is consolidated in [`hffgzktbcc-blip/ounce-core`](https://github.com/hffgzktbcc-blip/ounce-core).
+
 # ounce-spark
 
 A free, evidence-first stand-in for the NVIDIA DGX Spark: PTX-level functional emulation of GPU kernels
